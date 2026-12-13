@@ -1,0 +1,15 @@
+name: Hide
+version: 1.0
+main: com.f4iged.hide.HidePlugin
+api-version: "1.20"
+commands:
+  hide:
+    description: Toggle disguise mode
+    usage: /hide
+permissions:
+  4iged.hide:
+    description: Allows toggling disguise mode with /hide
+    default: op
+  4iged.hide.see:
+    description: Allows staff to see who is using /hide
+    default: op
