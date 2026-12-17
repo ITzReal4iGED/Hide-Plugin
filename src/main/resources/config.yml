@@ -1,0 +1,25 @@
+# Choose plugin language: "en" (English) or "ar" (Arabic)
+# اختر لغة البلقن: "en" للإنجليزية أو "ar" للعربية
+language: ar
+
+messages:
+  en:
+    only-players: "&cThis command can only be used by players."
+    no-permission: "&cYou don't have permission to use this command!"
+    hide-enabled: "&eDisguise mode enabled! Your name, rank, and skin are now hidden."
+    hide-disabled: "&aDisguise mode disabled. Your original name, rank, and skin have been restored."
+    watch-enabled: "&8[&eHide-Watch&8] &7Player &f{player} &7enabled disguise mode."
+    watch-disabled: "&8[&aHide-Watch&8] &7Player &f{player} &7disabled disguise mode."
+    watch-join-list: "&8[&eHide-Watch&8] &7Currently hidden: &f{players}"
+    chat-staff-prefix: "&e[Hidden: &c{player}&e] "
+    config-reloaded: "&aConfiguration reloaded! Language: &f{lang}"
+  ar:
+    only-players: "&cهذا الأمر مخصص للاعبين فقط."
+    no-permission: "&cليس لديك صلاحية لاستخدام هذا الأمر!"
+    hide-enabled: "&eتم تفعيل وضع الإخفاء! اسمك ورتبتك وسكنك مخفيين الآن."
+    hide-disabled: "&aتم إلغاء وضع الإخفاء. تم استعادة اسمك ورتبتك وسكنك الأصلي."
+    watch-enabled: "&8[&eHide-Watch&8] &7اللاعب &f{player} &7فعّل وضع الإخفاء."
+    watch-disabled: "&8[&aHide-Watch&8] &7اللاعب &f{player} &7ألغى وضع الإخفاء."
+    watch-join-list: "&8[&eHide-Watch&8] &7المخفيين حالياً: &f{players}"
+    chat-staff-prefix: "&e[مخفي: &c{player}&e] "
+    config-reloaded: "&aتم إعادة تحميل الإعدادات بنجاح! اللغة الحالية: &f{lang}"
