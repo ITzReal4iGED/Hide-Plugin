@@ -1,15 +1,19 @@
 name: Hide
-version: 1.0
+version: 1.1
 main: com.f4iged.hide.HidePlugin
 api-version: "1.20"
+softdepend: [TAB, PlaceholderAPI, SkinsRestorer]
 commands:
   hide:
-    description: Toggle disguise mode
-    usage: /hide
+    description: Toggle disguise mode or reload config
+    usage: /hide [reload]
 permissions:
   4iged.hide:
     description: Allows toggling disguise mode with /hide
     default: op
   4iged.hide.see:
     description: Allows staff to see who is using /hide
+    default: op
+  4iged.hide.reload:
+    description: Allows reloading config.yml with /hide reload
     default: op
